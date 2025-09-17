@@ -23,4 +23,19 @@ It provides a simple **menu-driven console application** where users can:
 
 ---
 
-## 📂 Project Structure
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1️⃣ Create Database & Table
+Run the following SQL in MySQL:
+```sql
+CREATE DATABASE MY_DATABASE;
+USE MY_DATABASE;
+
+CREATE TABLE blobdemo (
+  id INT PRIMARY KEY,
+  image LONGBLOB
+);
+
